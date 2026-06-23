@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Выбор языка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-center">
+    <div class="selection-container">
+        <h2 class="selection-title">Выберите язык обучения</h2>
+        <div class="lang-grid">
+            <div class="lang-card" onclick="selectLanguage('en')">
+                <span class="lang-name">English</span>
+            </div>
+            <div class="lang-card" onclick="selectLanguage('fr')">
+                <span class="lang-name">Français</span>
+            </div>
+            <div class="lang-card" onclick="selectLanguage('cn')">
+                <span class="lang-name">中文</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
